@@ -1,0 +1,16 @@
+Reporter_ID,Reporter_Name,Reporter_Tier,Reporter_Country,Is_Licensed,Credibility_Score,Specialty_Category
+REP_01,Journalist_1,Mid-Level,UK,True,8.3,Sports
+REP_02,Journalist_2,Senior,UAE,True,8.7,Politics
+REP_03,AutoBot_3,Automated_Bot,Cloud_Server,False,5.1,Politics
+REP_04,Journalist_4,Senior,Jordan,True,9.9,Tech
+REP_05,Journalist_5,Senior,Jordan,True,8.8,Tech
+REP_06,Journalist_6,Junior,UAE,True,6.1,Tech
+REP_07,Journalist_7,Senior,USA,True,9.9,Politics
+REP_08,Journalist_8,Mid-Level,UK,True,8.4,Politics
+REP_09,Journalist_9,Junior,Egypt,True,6.1,Breaking_News
+REP_10,Journalist_10,Junior,Saudi Arabia,True,6.0,Breaking_News
+REP_11,Journalist_11,Mid-Level,UAE,True,8.0,Economy
+REP_12,Journalist_12,Mid-Level,USA,True,7.9,Tech
+REP_13,Journalist_13,Junior,Jordan,False,5.5,Tech
+REP_14,Journalist_14,Mid-Level,USA,True,8.3,Breaking_News
+REP_15,Journalist_15,Senior,UK,True,9.0,Tech

@@ -1,0 +1,9 @@
+Source_ID,Source_Name,Source_Type,Reliability_Rating
+SRC_01,Field_Correspondents,Human_Verified,9.4
+SRC_02,Exclusive_Interviews,Human_Verified,9.6
+SRC_03,Official_Gov_Releases,Official_Agency,8.8
+SRC_04,Global_Wire_Agencies,Official_Agency,8.5
+SRC_05,Partner_Newsrooms,Human_Verified,7.9
+SRC_06,RSS_Auto_Aggregator,Automated_Feed,5.5
+SRC_07,Social_Media_Trends,Automated_Feed,4.8
+SRC_08,AI_Web_Scraper,Automated_Feed,4.2
